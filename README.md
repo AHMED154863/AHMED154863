@@ -1,8 +1,8 @@
 # Ahmed Zakaria
 
-Junior full-stack developer in Cairo, Egypt. Computer Science graduate (Arab Open University, 2026) and MEAN stack trainee at the National Telecommunication Institute.
+Junior full-stack developer in Cairo, Egypt. Computer Science graduate (Arab Open University, 2026) with MEAN stack training at the National Telecommunication Institute.
 
-**Front end:** React, Next.js, Angular, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Bootstrap
+**Front end:** React, Next.js, Angular, Vue.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Bootstrap
 **Back end:** Node.js, Express, MongoDB, Mongoose, REST APIs
 **Tools:** Git, GitHub, Vite, Webpack, Jest, React Testing Library
 
